@@ -91,7 +91,7 @@ FROM monthly
 ORDER BY month;
 ```
 
-👉 [View all 5 queries in analysis.sql](./data_analysis.sql)
+👉 👉 [View all 5 queries in data_analysis.sql](./sql/data_analysis.sql)
 
 ---
 
